@@ -11,7 +11,7 @@ warnings.filterwarnings('ignore')
 
 class ModelTester:
     def __init__(self, test_data_path=None):
-        self.test_data_path = test_data_path or '../Datasets/Sleep_health_and_lifestyle_dataset.csv'
+        self.test_data_path = test_data_path or 'dataset/Sleep_health_and_lifestyle_dataset.csv'
         self.models = {}
         self.encoders = {}
         self.scaler = None
