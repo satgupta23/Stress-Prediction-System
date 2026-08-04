@@ -471,7 +471,7 @@ class StressLevelPredictor:
 
 def main():
     # Initialize the predictor
-    predictor = StressLevelPredictor('../Datasets/Sleep_health_and_lifestyle_dataset.csv')
+    predictor = StressLevelPredictor('dataset/Sleep_health_and_lifestyle_dataset.csv')
     
     # Load and explore data
     predictor.load_and_explore_data()
