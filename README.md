@@ -49,7 +49,7 @@ A comprehensive machine learning system for predicting stress levels using vario
 ### Setup
 1. **Clone the repository**
    ```bash
-   cd "ML COURSE/app2-stress"
+   git clone https://github.com/satgupta23/Stress-Prediction-System.git
    ```
 
 2. **Install dependencies**
